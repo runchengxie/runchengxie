@@ -39,6 +39,6 @@ After editing, verify that:
 
 - all featured project links resolve to the intended GitHub repositories
 - project names, descriptions, and public or private labels match the repositories checked
-- English and Chinese sections describe the same current portfolio
+- README.md is the English canonical introduction and README.zh-CN.md describes the same current portfolio, with reciprocal language links
 - the Markdown renders cleanly
 - the working tree contains only the intended README and instruction changes

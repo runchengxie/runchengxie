@@ -1,125 +1,44 @@
 # Hi, I'm Richard
 
-I build tools for quantitative research, market data, portfolio construction, trading, and market reporting.
+[简体中文](README.zh-CN.md) · [Website](https://runchengxie.github.io/en/)
 
-My current work focuses on:
+I build tools for market data, quantitative research, backtesting and market reporting. I also write about investment cases and the evidence behind investment decisions.
 
-- market data collection, quality checks, and versioned datasets
-- cross-sectional factor research and tree-based models
-- deep-learning research on order-book, minute, and event-stream data
-- classic alpha factor workflows and out-of-sample validation
-- portfolio construction, backtesting, risk analysis, and target-position exports
-- broker execution, reconciliation, and operational tooling
-- public research results, automated market reports, and report delivery
-- language models for ranking stock candidates and recording how each selection was made
+## Explore the research
 
-## Current Projects
+- [A Study in Small Caps](https://github.com/runchengxie/a-study-in-small-caps): ongoing investigations into small stocks across markets, with interactive charts, literature cross-checks, samples and limitations. [Read the studies](https://runchengxie.github.io/a-study-in-small-caps/).
+- [Quant Market Research](https://github.com/runchengxie/quant-market-research): public methods and reviewed results on indices, ETFs, liquidity, trading capacity, cash flow and style factors. Earlier microcap studies remain dated sources; ongoing small-cap investigations live in A Study in Small Caps. [Browse the research](https://runchengxie.github.io/quant-market-research/).
+- [Quant Factor Observatory](https://github.com/runchengxie/quant-factor-observatory): factor definitions, data quality, study progress and reviewed summary results. Check each study's sample and evidence status. [Browse the catalog](https://runchengxie.github.io/quant-factor-observatory/).
+- [Quant Intel Pages](https://github.com/runchengxie/quant-intel-pages): the public website for market reports generated and validated by [quant-intel-platform](https://github.com/runchengxie/quant-intel-platform). [Read the reports](https://runchengxie.github.io/quant-intel-pages/).
 
-### [quant-market-data-platform](https://github.com/runchengxie/quant-market-data-platform)
+## Tools behind the research
 
-A tool for collecting, cleaning, checking, and publishing market data for quantitative research. Datasets have documented formats and versions. Current development focuses on mainland China.
+These projects exchange versioned data and results through explicit interfaces.
 
-### [quant-platform](https://github.com/runchengxie/quant-platform)
-
-A shared framework for backtesting, portfolio construction, risk analysis, and execution simulation. It also defines file formats for publishing research results.
-
-### [quant-market-research](https://github.com/runchengxie/quant-market-research)
-
-Equity research on indices and ETFs, liquidity, trading capacity, microcap stocks, cash flow, and style factors. Its [research website](https://runchengxie.github.io/quant-market-research/) publishes methods and reviewed results so readers can examine and reproduce the studies.
-
-### [quant-factor-observatory](https://github.com/runchengxie/quant-factor-observatory)
-
-A [factor research website](https://runchengxie.github.io/quant-factor-observatory/) with factor definitions, data-quality information, study progress, and reviewed summary results. It covers classic alphas, jump risk, Hermite features, fundamentals, and human-capital studies. Results from private research are reviewed and stripped of private details before publication.
-
-### [money-trees](https://github.com/runchengxie/money-trees)
-
-An A-share classic-alpha toolkit for factor computation, validation, genetic-algorithm mining, and research evidence across Alpha101, Alpha191, Alpha158, and Alpha360. It supports local Python and DolphinDB generation paths and rolling backtests. Portfolio construction, risk analysis, execution simulation, and backtest jobs belong to `quant-platform` and `quant-backtest-runtime`.
-
-### [quant-intel-platform](https://github.com/runchengxie/quant-intel-platform)
-
-A platform that collects market data and news, validates research artifacts, and generates reports for configured recipients. The separate [quant-intel-pages](https://github.com/runchengxie/quant-intel-pages) frontend publishes the [public market reports](https://runchengxie.github.io/quant-intel-pages/).
-
-### [quant-trading-workbench](https://github.com/runchengxie/quant-trading-workbench)
-
-A workbench for following markets, studying intraday trading ideas, and testing paper portfolios across A-share, Hong Kong, and US markets. Its web dashboard lets researchers inspect the data and results behind an idea.
-
-### [quant-deep-learning](https://github.com/runchengxie/quant-deep-learning)
-
-An independent research project on deep-learning models for structured market data. Current work studies next-day cross-sectional prediction on Chinese A-shares using order-book snapshots, minute-level inputs, and L2 event streams. The FI-2010 reproduction is tracked as a separate research track.
-
-## Selected Research and Experiments
-
-### [a-share-zoo-garden](https://github.com/runchengxie/a-share-zoo-garden)
-
-An index experiment based on A-share companies whose historical names contain animal or plant terms. The two groups have separate selection rules. It compares their performance with the CSI 300 and publishes daily index values, constituents, charts, and calculation methods.
-
-### [ai-stock-picker](https://github.com/runchengxie/ai-stock-picker)
-
-A tool that uses a language model to rank an existing shortlist of A-share or US stocks. It checks that the selected stocks come from that shortlist and saves the results as JSON, along with the inputs and records of the model call.
-
-## How the Projects Fit Together
-
-Each project has its own responsibility. They exchange data and results through documented file formats and interfaces.
-
-| Project | Responsibility |
+| Project | Current responsibility |
 | --- | --- |
-| `quant-market-data-platform` | Market-data collection, quality checks, versioning, and publication |
-| `quant-platform` | Shared backtesting, portfolio construction, risk, and execution simulation |
-| [quant-backtest-runtime](https://github.com/runchengxie/quant-backtest-runtime) | Running submitted backtests, tracking job status, and publishing results |
-| `quant-research` (private) | Proprietary strategies, features, models, experiments, and supporting results |
-| `quant-market-research` | Public market studies, methods, and results |
-| `quant-factor-observatory` | Factor catalogs, standardized studies, and reviewed summary results |
-| `quant-deep-learning` | Deep-learning model research for structured market data |
-| `quant-intel-platform` | Market-report generation, research-artifact validation, and report delivery |
-| `quant-intel-pages` | Public market-report website and static frontend |
+| [quant-market-data-platform](https://github.com/runchengxie/quant-market-data-platform) | Collect, standardize, check and publish market-data assets, primarily for mainland China. |
+| [quant-backtest-engine](https://github.com/runchengxie/quant-backtest-engine) | Reusable execution and accounting libraries, with Rust, CLI and Python entry points. Supported inputs and execution rules depend on the entry point. |
+| [quant-platform](https://github.com/runchengxie/quant-platform) | Research workflows, portfolio construction, risk analysis and result contracts, using Engine's execution and accounting interfaces. |
+| [quant-backtest-runtime](https://github.com/runchengxie/quant-backtest-runtime) | Durable backtest jobs, worker processes, cancellation and checked result publication. |
+| [quant-task-orchestrator](https://github.com/runchengxie/quant-task-orchestrator) | Coordinate dependencies, approvals and evidence across owner systems through CLI, terminal and local API views. Runtime owns execution; Research owns admission and promotion. |
+| [quant-deep-learning](https://github.com/runchengxie/quant-deep-learning) | Deep-learning research on order-book, minute and L2 event-stream data for next-day A-share prediction. FI-2010 reproduction is a separate track. |
+| [money-trees](https://github.com/runchengxie/money-trees) | Classic-alpha computation, validation, genetic-algorithm mining and research evidence for Alpha101, Alpha191, Alpha158 and Alpha360. |
+| [quant-trading-workbench](https://github.com/runchengxie/quant-trading-workbench) | Market observation, intraday research and paper-portfolio experiments, with a web dashboard for inspecting snapshots and evidence. |
 
-Production settings stay in private repositories. Raw market data, credentials, and full research outputs are stored separately from source code. Public research sites publish reviewed results.
+## Selected experiments
 
-[research-workspace](https://github.com/runchengxie/research-workspace) is archived. It preserves older versions and migration documentation. `alpha-research`, `portfolio-backtester`, `strategy-pipeline`, and `quant-execution-engine` are also archived. New development takes place in the projects listed above.
+- [a-share-zoo-garden](https://github.com/runchengxie/a-share-zoo-garden) builds separate animal and plant portfolios from historical A-share company names. It publishes constituents, methods and comparisons with a CSI 300 ETF. Historical results replay rules compiled later. [Open the website](https://a-share-zoo-garden.pages.dev/).
+- [ai-stock-picker](https://github.com/runchengxie/ai-stock-picker) uses a language model to rank an existing A-share or US stock shortlist, validates the selection and retains inputs and model-call evidence. It does not generate the candidate pool or place orders.
 
-## What I care about
+## Boundaries and working approach
 
-- research that can be rerun from documented data and steps
-- results that can be checked against the data
-- documented data formats, versioned files, and records of each run
-- clear responsibilities for data, research, backtesting, execution, and operations
-- small tools that are easy to inspect and useful in practice
+Private strategy implementations, features, models and full experiment records live in `quant-research`. Production configuration is kept separately. Raw market data, credentials and full run outputs stay outside source repositories. Public sites publish reviewed results with their sample and interpretation limits.
 
-## Stack
+[research-workspace](https://github.com/runchengxie/research-workspace), `alpha-research`, `portfolio-backtester`, `strategy-pipeline` and `quant-execution-engine` are archived historical repositories. Current work uses the independent projects above.
 
-`Python` `TypeScript` `JavaScript` `Astro` `Pandas` `NumPy` `scikit-learn` `XGBoost` `LightGBM` `Optuna` `PyArrow/Parquet` `DuckDB` `TuShare` `DolphinDB` `TimescaleDB` `uv` `Ruff` `ty` `GitHub Actions`
+I care about research that can be rerun, conclusions tied to evidence, versioned interfaces and clear ownership of data, research, execution and operations.
 
-I also use Rust for order-book processing, Go for operational tools, and shell scripts for deployment.
+I mainly use Python and TypeScript, with Rust for backtesting and order-book processing, Go for operational tools, and shell scripts for deployment.
 
-## Elsewhere
-
-- Notes / Website: [runchengxie.github.io](https://runchengxie.github.io)
-
----
-
-## 中文简介
-
-我开发量化研究和交易工具，包括市场数据处理、因子研究、组合构建、回测、交易执行和市场报告。
-
-我也用 Rust 处理订单簿，用 Go 编写运维工具，用 Shell 脚本完成部署。
-
-这些项目各自负责一部分工作，通过约定的数据格式和接口交换数据与研究结果。
-
-公开项目主要包括：
-
-- `quant-market-data-platform` 采集和检查市场数据，按版本发布数据集。
-- `quant-platform` 提供组合构建、回测、风险分析和交易执行模拟工具。
-- `quant-backtest-runtime` 执行提交的回测任务，记录任务状态并发布结果。
-- `quant-market-research` 发布市场研究方法和结果，方便读者查看和复现。
-- `quant-factor-observatory` 展示因子定义、数据质量、研究进展和审核后的汇总结果。
-- `quant-intel-platform` 采集市场数据与新闻、校验研究产物、生成和投递市场日报。
-- `quant-intel-pages` 负责公开市场日报网站和静态前端。
-- `quant-trading-workbench` 用于观察市场、研究日内交易思路和测试模拟组合。
-- `money-trees` 是 A 股经典因子研究工具，涵盖 Alpha101、Alpha191、Alpha158 和 Alpha360，支持因子计算、校验、遗传算法挖掘、研究证据生成，以及 Python 和 DolphinDB 两种本地生成路径与滚动回测。组合构建、风险分析、执行模拟和回测任务由 `quant-platform` 与 `quant-backtest-runtime` 负责。
-- `quant-deep-learning` 独立研究结构化市场数据的深度学习模型，当前关注 A 股次日横截面预测和盘口、分钟及 L2 事件流输入。FI-2010 复现单独记录。
-- `ai-stock-picker` 用大语言模型对已有股票候选名单排序，保存结果、输入数据和模型调用记录。
-- `a-share-zoo-garden` 根据公司历史名称构建动植物主题指数，并与沪深 300 比较。
-
-策略细节、模型和完整研究记录保留在私有仓库 `quant-research` 中，生产配置也保存在私有仓库中。原始市场数据、密钥和完整运行结果存放在代码仓库之外。公开网站发布审核后的研究结果。
-
-`research-workspace` 等旧框架仓库已归档，保留历史版本和迁移说明。公开市场日报由 [`quant-intel-pages`](https://runchengxie.github.io/quant-intel-pages/) 发布，`quant-intel-platform` 负责生成、校验和投递。
+[Investment writing and project links](https://runchengxie.github.io/en/)

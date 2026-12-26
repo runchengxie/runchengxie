@@ -19,6 +19,14 @@
 
 ## 公开研究
 
+### [市场研究](https://github.com/runchengxie/quant-market-research)
+
+[低换手率股票后续收益更高吗？](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/low-turnover.zh-CN.md) 2019 年 5 月至 2026 年 6 月，研究按月分组，共 86 次。在筛选后的样本里，低换手组月均收益比高换手组高 1.38 个百分点。扣除交易成本后还差多少，仍需验证。
+
+### [市场报告](https://github.com/runchengxie/quant-intel-pages)
+
+[打开报告网站](https://runchengxie.github.io/quant-intel-pages/)，可以对照美股早报和亚洲晚报，也可以从周报里看市场风格的变化。每期报告都列出数据来源，注明哪些数据有缺失。
+
 ### [小微盘研究](https://github.com/runchengxie/a-study-in-small-caps)
 
 [回看 2024 年的回撤](https://runchengxie.github.io/a-study-in-small-caps/investigations/2024-microcap-drawdown/)。从图表里能看出 A 股微盘股跌了多少。要判断当时能卖出多少股，光看报价还不够。

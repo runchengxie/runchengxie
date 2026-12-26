@@ -19,6 +19,14 @@ To follow a single order, try the [five-share example](https://github.com/runche
 
 ## Research you can explore
 
+### [Quant Market Research](https://github.com/runchengxie/quant-market-research)
+
+[Do low-turnover stocks earn higher returns?](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/low-turnover.md) Across 86 monthly selections from May 2019 to June 2026, the low-turnover group beat the high-turnover group by 1.38 percentage points per month on average. The study uses a filtered sample and leaves trading costs open.
+
+### [Quant Market Intel Pages](https://github.com/runchengxie/quant-intel-pages)
+
+[Read the market reports](https://runchengxie.github.io/quant-intel-pages/en/). Compare the U.S. morning report with the Asia evening review or follow shifts in market style in the weekly report. Each edition links to sources and notes gaps in the data.
+
 ### [A Study in Small Caps](https://github.com/runchengxie/a-study-in-small-caps)
 
 [Explore the 2024 drawdown](https://runchengxie.github.io/a-study-in-small-caps/investigations/2024-microcap-drawdown/). The charts show how far A-share microcaps fell. A quoted price alone tells us little about how many shares an investor could sell.

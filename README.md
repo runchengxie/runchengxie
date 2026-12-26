@@ -1,8 +1,21 @@
 # Hi, I'm Richard
 
-[简体中文](README.zh-CN.md) · [Investment writing](https://runchengxie.github.io/en/)
+[简体中文](README.zh-CN.md) · [Investment writing](https://runchengxie.github.io/en/) · [More projects](https://runchengxie.github.io/en/projects/)
 
-I study Chinese equities and build backtesting tools. Two questions come up in my work. What could an investor have known on the day of a decision? How much of the order could have filled at the price in the backtest?
+I study Chinese equities and build a platform for quantitative research and backtesting. Two questions guide my backtests. What information was available when I picked the stocks? How many shares could I have traded at the price in the simulation?
+
+## Quantitative research and backtesting
+
+Start with a [portfolio backtest](https://github.com/runchengxie/quant-platform/blob/main/docs/getting-started/first-backtest.md). The example ranks four stocks each day over three days of synthetic data and gives the top two equal weights. With zero costs, the total return is 0%. Change `default_cost_bps` from `0.0` to `10.0` and the same portfolio returns about −0.11%.
+
+| Project | What it does |
+| --- | --- |
+| [quant-platform](https://github.com/runchengxie/quant-platform) | Turns scores and portfolio constraints into target holdings, analyzes risk and summarizes backtests. It uses the engine for trade simulation and accounting. |
+| [quant-backtest-engine](https://github.com/runchengxie/quant-backtest-engine) | Simulates fills from market data and orders, then updates cash and positions. Run it independently from Rust, the CLI or Python. |
+| [quant-backtest-runtime](https://github.com/runchengxie/quant-backtest-runtime) | Submit or cancel queued backtests through the Go CLI. Workers run jobs and check results before saving them. SQLite tracks job state. |
+| [quant-market-data-platform](https://github.com/runchengxie/quant-market-data-platform) | Prepares and checks market data, then publishes versioned datasets for research. Coverage focuses on mainland China. |
+
+To follow a single order, try the [five-share example](https://github.com/runchengxie/quant-backtest-engine#run-an-event-level-example). Only two shares are available at the best ask of CNY 10. The next three cost CNY 10.10 each. With a CNY 0.05 fee, the account pays CNY 50.35.
 
 ## Research you can explore
 
@@ -17,7 +30,3 @@ Inovance described a linear actuator as under development in its FY2024 annual r
 ### [Quant Factor Observatory](https://github.com/runchengxie/quant-factor-observatory)
 
 [Browse the catalog](https://runchengxie.github.io/quant-factor-observatory/) to check how a factor is defined and which observations are missing. The Alpha 810 studies include estimates of uncertainty and adjustments for testing many factors at once.
-
-## Run a backtest
-
-[Quant Backtest Engine](https://github.com/runchengxie/quant-backtest-engine) simulates fills and updates cash and positions. In the [five-share example](https://github.com/runchengxie/quant-backtest-engine#run-an-event-level-example), only two shares are available at the best ask. Run the example with the included order book to see how the second price level and fees affect the total.

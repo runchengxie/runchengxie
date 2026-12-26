@@ -25,11 +25,11 @@
 
 ### [市场报告](https://github.com/runchengxie/quant-intel-pages)
 
-[打开报告网站](https://runchengxie.github.io/quant-intel-pages/)，可以对照美股早报和亚洲晚报，也可以从周报里看市场风格的变化。每期报告都列出数据来源，注明哪些数据有缺失。
+[打开报告网站](https://runchengxie.github.io/quant-intel-pages/?locale=zh-CN)，可以对照美股早报和亚洲晚报，也可以从周报里看市场风格的变化。每期报告都列出数据来源，注明哪些数据有缺失。
 
 ### [小微盘研究](https://github.com/runchengxie/a-study-in-small-caps)
 
-[回看 2024 年的回撤](https://runchengxie.github.io/a-study-in-small-caps/investigations/2024-microcap-drawdown/)。从图表里能看出 A 股微盘股跌了多少。要判断当时能卖出多少股，光看报价还不够。
+[回看 2024 年的回撤](https://runchengxie.github.io/a-study-in-small-caps/investigations/2024-microcap-drawdown/?lang=zh-CN)。从图表里能看出 A 股微盘股跌了多少。要判断当时能卖出多少股，光看报价还不够。
 
 ### [公司公告研究](https://github.com/runchengxie/quant-alternative-data)
 

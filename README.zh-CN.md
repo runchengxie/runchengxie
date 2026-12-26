@@ -1,8 +1,21 @@
 # 你好，我是 Richard
 
-[English](README.md) · [投资文章](https://runchengxie.github.io/zh/)
+[English](README.md) · [投资文章](https://runchengxie.github.io/zh/) · [更多项目](https://runchengxie.github.io/zh/projects/)
 
-我研究中国股票，也开发回测工具。我经常要核对两个问题。做决定那天，投资者能看到哪些信息？按回测用的价格下单，能成交多少股？
+我研究中国股票，也开发量化研究和回测平台。做回测时，我经常要核对两个问题。选股那天，投资者能看到哪些信息？按回测用的价格下单，能成交多少股？
+
+## 量化研究与回测平台
+
+可以先跑一次[组合回测](https://github.com/runchengxie/quant-platform/blob/main/docs/getting-started/first-backtest.zh-CN.md)。示例用三天的模拟行情，每天给四只股票打分，等权持有排名前两只。不计交易成本时，累计收益率是 0%。把 `default_cost_bps` 从 `0.0` 改成 `10.0`，同一个组合的累计收益率就变成了约 −0.11%。
+
+| 项目 | 用途 |
+| --- | --- |
+| [quant-platform](https://github.com/runchengxie/quant-platform) | 根据评分和组合约束确定目标持仓，分析风险，汇总回测结果。交易和账户核算由引擎处理。 |
+| [quant-backtest-engine](https://github.com/runchengxie/quant-backtest-engine) | 根据行情和订单模拟成交，更新现金和持仓。可以用 Rust、命令行或 Python 单独运行。 |
+| [quant-backtest-runtime](https://github.com/runchengxie/quant-backtest-runtime) | 批量回测时，用 Go 命令行提交或取消任务。工作进程执行任务，校验结果后保存。SQLite 记录任务状态。 |
+| [quant-market-data-platform](https://github.com/runchengxie/quant-market-data-platform) | 整理和校验行情数据，按版本发布，供研究程序读取。目前主要覆盖中国内地市场。 |
+
+如果只想看一笔订单怎么成交，可以试试[买入 5 股的例子](https://github.com/runchengxie/quant-backtest-engine/blob/main/README.zh-CN.md)。卖一价是 10 元，只有 2 股。剩下 3 股按 10.10 元成交，加上 0.05 元手续费，一共花了 50.35 元。
 
 ## 公开研究
 
@@ -17,7 +30,3 @@
 ### [因子观测站](https://github.com/runchengxie/quant-factor-observatory)
 
 [查因子目录](https://runchengxie.github.io/quant-factor-observatory/)，了解因子怎么算，哪些数据有缺失。Alpha 810 研究还给出了估计结果的不确定性，以及同时检验多个因子后的校正结果。
-
-## 动手跑一次回测
-
-[Quant Backtest Engine](https://github.com/runchengxie/quant-backtest-engine) 模拟订单成交，逐笔更新现金和持仓。[试着买 5 股](https://github.com/runchengxie/quant-backtest-engine/blob/main/README.zh-CN.md)，卖一价上只有 2 股。用仓库自带的订单簿跑一次，就能算出剩下 3 股按卖二价成交后，连手续费一共花了多少钱。

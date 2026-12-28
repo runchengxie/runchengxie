@@ -13,10 +13,11 @@ I study Chinese equities and build a platform for quantitative research and back
 | [quant-backtest-runtime](https://github.com/runchengxie/quant-backtest-runtime) | Submit or cancel queued backtests through the Go CLI. Workers run jobs and check results before saving them. SQLite tracks job state. |
 | [quant-market-data-platform](https://github.com/runchengxie/quant-market-data-platform) | Prepares and checks market data, then publishes versioned datasets for research. Coverage focuses on mainland China. |
 
-### Two examples with synthetic data
+### Two studies using historical A-share data
 
-- [Portfolio backtest](https://github.com/runchengxie/quant-platform/blob/main/docs/getting-started/first-backtest.md). Rank four stocks each day for three days and split the portfolio equally between the top two. Change the trading fee and compare net returns for the same holdings.
-- [Order execution](https://github.com/runchengxie/quant-backtest-engine#run-an-event-level-example). A five-share order fills two shares at the best ask of CNY 10 and three at CNY 10.10. With a CNY 0.05 fee, the account pays CNY 50.35.
+[How much of a microcap portfolio could the simulator buy at different fund sizes?](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/execution-cost-expansion-20261012.md#existing-strategy-comparison) Over 56 trading days in early 2025, the simulator capped trading in each stock at 5% of its daily traded value. Before costs, the share of total buy order value filled fell from 95.3% at CNY 10 million in starting capital to 68.6% at CNY 1 billion.
+
+[Could the top ten ask levels cover a CNY 1 million buy order?](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/execution-cost-expansion-20261012.md) Across 306,483 valid two-sided order book snapshots from ten selected trading days, displayed shares covered a CNY 100,000 order in 99.68% of snapshots and a CNY 1 million order in 62.12%. Displayed size alone cannot establish a fill. An [audit of order and trade events](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/execution-cost-expansion-20261012.md#order-flow-fitness) found missing orders and out-of-sequence timestamps that prevent reliable full-book replay.
 
 ## Research you can explore
 

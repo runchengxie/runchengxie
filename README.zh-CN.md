@@ -13,10 +13,11 @@
 | [quant-backtest-runtime](https://github.com/runchengxie/quant-backtest-runtime) | 批量回测时，用 Go 命令行提交或取消任务。工作进程执行任务，校验结果后保存。SQLite 记录任务状态。 |
 | [quant-market-data-platform](https://github.com/runchengxie/quant-market-data-platform) | 整理和校验行情数据，按版本发布，供研究程序读取。目前主要覆盖中国内地市场。 |
 
-### 两个模拟示例
+### A 股历史数据案例
 
-- [组合回测](https://github.com/runchengxie/quant-platform/blob/main/docs/getting-started/first-backtest.zh-CN.md)用三天模拟行情，每天从四只股票中选出评分最高的两只，各持有 50%。调整交易费率，看看同一组持仓的净收益怎么变。
-- [订单成交](https://github.com/runchengxie/quant-backtest-engine/blob/main/README.zh-CN.md)模拟买入 5 股。卖一价 10 元只能买到 2 股，其余 3 股按 10.10 元成交。加上 0.05 元手续费，账户共扣款 50.35 元。
+[资金规模扩大后，微盘组合还能买到多少？](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/execution-cost-expansion-20261012.zh-CN.md#现有策略的成本与资金敏感性) 在 2025 年一季度的 56 个交易日里，模拟器限制每只股票的交易金额，最多占该股当天成交额的 5%。在不计成本的情景下，初始资金从 1,000 万元增至 10 亿元，累计买入成交金额占买入委托金额的比例从 95.3% 降至 68.6%。
+
+[十档卖盘够买 100 万元吗？](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/execution-cost-expansion-20261012.zh-CN.md) 在 10 个交易日抽取的 306,483 个有效双边盘口快照中，卖方前十档挂单量能覆盖 10 万元买单的占 99.68%，能覆盖 100 万元买单的占 62.12%。这些比例只描述当时的挂单量。[逐笔委托和成交记录核查](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/execution-cost-expansion-20261012.zh-CN.md#订单流能支持什么)发现部分记录缺失或时间倒序，尚无法可靠还原完整订单簿。
 
 ## 公开研究
 

@@ -6,8 +6,6 @@ I study Chinese equities and build a platform for quantitative research and back
 
 ## Quantitative research and backtesting
 
-Start with a [portfolio backtest](https://github.com/runchengxie/quant-platform/blob/main/docs/getting-started/first-backtest.md). The example ranks four stocks each day over three days of synthetic data and gives the top two equal weights. With zero costs, the total return is 0%. Change `default_cost_bps` from `0.0` to `10.0` and the same portfolio returns about −0.11%.
-
 | Project | What it does |
 | --- | --- |
 | [quant-platform](https://github.com/runchengxie/quant-platform) | Turns scores and portfolio constraints into target holdings, analyzes risk and summarizes backtests. It uses the engine for trade simulation and accounting. |
@@ -15,26 +13,37 @@ Start with a [portfolio backtest](https://github.com/runchengxie/quant-platform/
 | [quant-backtest-runtime](https://github.com/runchengxie/quant-backtest-runtime) | Submit or cancel queued backtests through the Go CLI. Workers run jobs and check results before saving them. SQLite tracks job state. |
 | [quant-market-data-platform](https://github.com/runchengxie/quant-market-data-platform) | Prepares and checks market data, then publishes versioned datasets for research. Coverage focuses on mainland China. |
 
-To follow a single order, try the [five-share example](https://github.com/runchengxie/quant-backtest-engine#run-an-event-level-example). Only two shares are available at the best ask of CNY 10. The next three cost CNY 10.10 each. With a CNY 0.05 fee, the account pays CNY 50.35.
+### Two examples with synthetic data
+
+- [Portfolio backtest](https://github.com/runchengxie/quant-platform/blob/main/docs/getting-started/first-backtest.md). Rank four stocks each day for three days and split the portfolio equally between the top two. Change the trading fee and compare net returns for the same holdings.
+- [Order execution](https://github.com/runchengxie/quant-backtest-engine#run-an-event-level-example). A five-share order fills two shares at the best ask of CNY 10 and three at CNY 10.10. With a CNY 0.05 fee, the account pays CNY 50.35.
 
 ## Research you can explore
 
 ### [Quant Market Research](https://github.com/runchengxie/quant-market-research)
 
-[Do low-turnover stocks earn higher returns?](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/low-turnover.md) Across 86 monthly selections from May 2019 to June 2026, the low-turnover group beat the high-turnover group by 1.38 percentage points per month on average. The study uses a filtered sample and leaves trading costs open.
+I study index replication, ETF tracking, market liquidity and equity factors. The studies document sample selection, calculations and limitations.
+
+Case study · [Do low-turnover stocks earn higher returns?](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/low-turnover.md) Across 86 monthly selections from May 2019 to June 2026, the low-turnover group outperformed the high-turnover group by 1.38 percentage points per month on average in a filtered A-share sample. The gap after trading costs remains an open question.
 
 ### [Quant Market Intel Pages](https://github.com/runchengxie/quant-intel-pages)
 
-[Read the market reports](https://runchengxie.github.io/quant-intel-pages/en/). Compare the U.S. morning report with the Asia evening review or follow shifts in market style in the weekly report. Each edition links to sources and notes gaps in the data.
+[The archive](https://runchengxie.github.io/quant-intel-pages/en/) covers U.S. mornings, Asian market closes and weekly shifts in market style. Each report lists observation dates, sources and gaps in the data. Updates are paused.
 
 ### [A Study in Small Caps](https://github.com/runchengxie/a-study-in-small-caps)
 
-[Explore the 2024 drawdown](https://runchengxie.github.io/a-study-in-small-caps/investigations/2024-microcap-drawdown/). The charts show how far A-share microcaps fell. A quoted price alone tells us little about how many shares an investor could sell.
+I compare small-cap returns and drawdowns across markets and study how much investors could sell during a decline and at what price.
+
+Case study · [The 2024 A-share microcap drawdown](https://runchengxie.github.io/a-study-in-small-caps/investigations/2024-microcap-drawdown/) shows how far prices fell. The companion [study of exit liquidity and turnover](https://runchengxie.com/a-study-in-small-caps/investigations/exit-liquidity-and-turnover/) examines what could have limited sales at those prices.
 
 ### [Company disclosures](https://github.com/runchengxie/quant-alternative-data)
 
-Inovance described a linear actuator as under development in its FY2024 annual report and under validation in its FY2025 report. Did a customer place an order? [Compare the annual reports](https://github.com/runchengxie/quant-alternative-data/blob/main/docs/pilot.md) to see what the company confirmed and what remains open.
+I track product milestones across filings and use financial statements to study how R&D spending and inventory changes relate to later business performance.
+
+Case study · [What happened after manufacturers built up inventory?](https://github.com/runchengxie/quant-alternative-data/blob/main/docs/inventory.md) Across five manufacturers listed in Japan and Hong Kong, inventory value and inventory days rose together 15 times. Sales grew the following year in 11 cases. In eight of those, gross margin also held steady or improved.
+
+[Two Inovance annual reports](https://github.com/runchengxie/quant-alternative-data/blob/main/docs/pilot.md) illustrate how I check a product milestone. Inovance reported development in FY2024 and validation in FY2025. Neither report confirmed a customer order.
 
 ### [Quant Factor Observatory](https://github.com/runchengxie/quant-factor-observatory)
 
-[Browse the catalog](https://runchengxie.github.io/quant-factor-observatory/) to check how a factor is defined and which observations are missing. The Alpha 810 studies include estimates of uncertainty and adjustments for testing many factors at once.
+[The catalog](https://runchengxie.github.io/quant-factor-observatory/) documents A-share factor definitions and data coverage. In Alpha 810, compare results before and after adjusting for multiple tests to see how testing many factors affects the conclusions.
